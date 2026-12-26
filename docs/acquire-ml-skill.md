@@ -1,6 +1,6 @@
 # Acquire ML Skill — Maintainer Guideline
 
-> **Status**: Repo guideline for maintainers of the `ml-skills` plugin. Not a runtime skill — read this before adding or editing a single SKILL.md.
+> **Status**: Repo guideline for maintainers of the `ml-skills` plugin. Not a runtime skill — read this before adding or editing a single REFERENCE.md.
 
 Create a new skill or update one existing skill in the `ml-skills` plugin library.
 
@@ -50,7 +50,7 @@ If any of these answers come out as "I don't know", stop and research — don't 
 
 ## Repository Structure
 
-The plugin ships **one** skill — `ml-review` — at `skills/ml-review/SKILL.md`. Every other ML topic lives under `skills/ml-review/references/<folder>/<topic>/SKILL.md` and is read on demand by the skill (Claude's `references/` convention: not auto-loaded into context).
+The plugin ships **one** skill — `ml-review` — at `skills/ml-review/SKILL.md`. Every other ML topic lives under `skills/ml-review/references/<folder>/<topic>/REFERENCE.md` and is read on demand by the skill (Claude's `references/` convention: not auto-loaded into context).
 
 ```
 skills/
@@ -80,7 +80,7 @@ skills/
 
 The two meta-guidelines (`acquire-ml-skill.md`, `refine-ml-skill.md`) live in `docs/` — not under `skills/` — because they're for repo maintainers and would otherwise burn ~360 tokens of context every session.
 
-**Terminology note**: throughout this guide, "skill" refers to a single SKILL.md file under `references/<folder>/<topic>/`. There is only one *plugin-level* skill (`ml-review`); every other SKILL.md is a *reference* read on demand by the plugin-level skill.
+**Terminology note**: throughout this guide, "skill" refers to a single REFERENCE.md file under `references/<folder>/<topic>/`. There is only one *plugin-level* skill (`ml-review`); every other REFERENCE.md is a *reference* read on demand by the plugin-level skill.
 
 ## Quality Standards
 
@@ -100,7 +100,7 @@ Lead with **why this exists**, not code. The reader should understand the proble
 **Reach for this when**: [Decision criteria vs alternatives]
 ```
 
-### 2. SKILL.md Format
+### 2. REFERENCE.md Format
 
 ```markdown
 ---
@@ -162,7 +162,7 @@ Every skill must help the reader choose. At minimum one table of the form:
 
 ### 6. Index Files
 
-Each folder has its own `SKILL.md` that lists children in a table. Keep index files as concise routers — no duplicating content from child skills.
+Each folder has its own `REFERENCE.md` that lists children in a table. Keep index files as concise routers — no duplicating content from child skills.
 
 ---
 
@@ -170,13 +170,13 @@ Each folder has its own `SKILL.md` that lists children in a table. Keep index fi
 
 1. **Decide placement**: Which folder does it belong in? If none fit, propose a new folder.
 2. **Research**: Gather from official docs + GitHub repo + seminal paper. Use web search or spawn agents for this.
-3. **Write `skills/ml-review/references/<folder>/<topic>/SKILL.md`** satisfying all quality standards above:
+3. **Write `skills/ml-review/references/<folder>/<topic>/REFERENCE.md`** satisfying all quality standards above:
    - [ ] YAML frontmatter with `name` and `description` (include trigger phrases in description)
    - [ ] `## Why This Exists` (Problem / Key insight / Reach for this when)
    - [ ] Code examples (PyTorch + sklearn/framework-agnostic where applicable)
    - [ ] Decision table vs alternatives
    - [ ] `## References` with verified links
-4. **Update parent index**: Add a row to the folder's `SKILL.md` table
+4. **Update parent index**: Add a row to the folder's `REFERENCE.md` table
 5. **Verify links**: `curl -sI` each URL in the References section
 
 ## Workflow: Updating an Existing Skill

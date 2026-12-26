@@ -1,10 +1,12 @@
 # ML Skills
 
-A Claude Code plugin that ships **one** skill — `ml-review` — and a curated reference library of ~80 ML topics. The skill routes broad ML/DL questions, reviews ML approaches, analyzes pipelines, and suggests solutions; the references hold the deep treatment of each topic and are read on demand by the skill.
+A Claude Code and Codex plugin that ships **one** skill — `ml-review` — and a curated reference library of ~80 ML topics. The skill routes broad ML/DL questions, reviews ML approaches, analyzes pipelines, and suggests solutions; the references hold the deep treatment of each topic and are read on demand by the skill.
 
 **Author**: [hung-phan](https://github.com/hung-phan)
 
 ## Install
+
+### Claude Code
 
 Register as a plugin marketplace, then install:
 
@@ -19,6 +21,18 @@ Register as a plugin marketplace, then install:
 claude plugin marketplace add ./
 claude plugin install ml-skills@ml-skills
 ```
+
+### Codex
+
+Codex reads the same `.claude-plugin/marketplace.json`:
+
+```bash
+codex plugin marketplace add hung-phan/ml-skills
+codex plugin add ml-skills@ml-skills
+```
+
+For development, use `codex plugin marketplace add ./` instead. To update, run
+`codex plugin marketplace upgrade ml-skills`, then the `codex plugin add` command again.
 
 ## How to Use
 

@@ -32,7 +32,7 @@ When unsure between concept and review, default to concept — easier to escalat
 - **The wiki** — `<base>/references/` (base directory is announced on invocation; use absolute paths). Three tiers:
   - **Manifest (on demand)** — run `python scripts/extract-manifest.py [keyword ...]` from the skill root. It prints every topic's `name` + symptom-rich `description` from its frontmatter, grouped by category. Multiple keywords are AND by default; pass `--any` for OR. Use this to discover candidates without loading full pages.
   - **Category index** at `references/<category>/INDEX.md` — decision trees, rules of thumb, and `See Also` cross-links. Useful when the user is choosing between options or you need to cross categories.
-  - **Topic page** at `references/<category>/<topic>/SKILL.md` — the canonical entry. Read in full before citing.
+  - **Topic page** at `references/<category>/<topic>/REFERENCE.md` — the canonical entry. Read in full before citing.
 - **The web** — current examples, version- or time-sensitive claims (defaults, deprecations, CVEs, pricing, recent releases, benchmark numbers, attention/quant flag support), and anything outside the wiki's scope. Prefer primary sources (vendor docs, arXiv papers, project READMEs, changelogs) when available, but a good blog post or talk is fine if it's the best source.
 - **Working knowledge** — concepts and "X vs Y" comparisons. Not for specific numbers or version claims unless verified.
 
@@ -42,7 +42,7 @@ Adapt to the problem. "What is GQA?" may be one paragraph from working knowledge
 
 1. Run `python scripts/extract-manifest.py [keyword ...]` — keywords are optional (omit them to dump the full manifest). Match each topic's description against the user's symptoms and pick one or more candidates.
 2. If the user is choosing between options, or you need cross-category context, read the relevant category `INDEX.md` for its decision trees and `See Also` links.
-3. Read the candidate topic's `SKILL.md` in full before citing it. Don't cite from the manifest description alone.
+3. Read the candidate topic's `REFERENCE.md` in full before citing it. Don't cite from the manifest description alone.
 
 ## Claims and citations
 

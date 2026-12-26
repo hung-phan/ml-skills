@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Print a flat manifest of every wiki topic by reading each SKILL.md's YAML
+Print a flat manifest of every wiki topic by reading each REFERENCE.md's YAML
 frontmatter. On-demand only — never writes to disk. Run when you need to
 discover topics without loading full pages.
 
@@ -70,7 +70,7 @@ def main() -> int:
     any_mode, keywords = parse_args(sys.argv[1:])
 
     by_category: dict[str, list[tuple[str, str, Path]]] = {}
-    for skill in sorted(WIKI_ROOT.glob("*/*/SKILL.md")):
+    for skill in sorted(WIKI_ROOT.glob("*/*/REFERENCE.md")):
         fm = parse_frontmatter(skill)
         if not fm or "name" not in fm or "description" not in fm:
             print(f"WARN: missing/invalid frontmatter: {skill}", file=sys.stderr)

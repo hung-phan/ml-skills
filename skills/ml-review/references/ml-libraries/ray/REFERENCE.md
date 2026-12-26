@@ -21,10 +21,10 @@ description: Distributed Python framework for ML workloads. Sub-skills cover Cor
 
 | Skill | Path | Use When |
 |-------|------|----------|
-| **Core** | `core/SKILL.md` | Parallelizing tasks, building stateful actors, resource management |
-| **Data** | `data/SKILL.md` | Preprocessing datasets too large for memory, streaming tokenization |
-| **Serve** | `serve/SKILL.md` | Deploying models with autoscaling, batching, multi-model DAGs |
-| **Tune** | `tune/SKILL.md` | Hyperparameter search with early stopping (ASHA, PBT, Optuna) |
+| **Core** | `core/REFERENCE.md` | Parallelizing tasks, building stateful actors, resource management |
+| **Data** | `data/REFERENCE.md` | Preprocessing datasets too large for memory, streaming tokenization |
+| **Serve** | `serve/REFERENCE.md` | Deploying models with autoscaling, batching, multi-model DAGs |
+| **Tune** | `tune/REFERENCE.md` | Hyperparameter search with early stopping (ASHA, PBT, Optuna) |
 
 Also see: `ml-training/ray-distributed-sft/` for Ray Train + TRL fine-tuning.
 

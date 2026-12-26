@@ -74,8 +74,8 @@ List the matches in a short table:
 
 | Skill path | Current claim about the topic |
 |------------|-------------------------------|
-| `skills/ml-review/references/ml-architectures/attention/SKILL.md` | … |
-| `skills/ml-review/references/ml-libraries/vllm/SKILL.md` | … |
+| `skills/ml-review/references/ml-architectures/attention/REFERENCE.md` | … |
+| `skills/ml-review/references/ml-libraries/vllm/REFERENCE.md` | … |
 
 Also list **likely-but-missing** skills — folders that *should* mention the topic but don't. Those become add-or-extend targets.
 
